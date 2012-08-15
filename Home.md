@@ -1,1 +1,4 @@
-Welcome to the vhdllab wiki!
+Links:
+
+ * [Documentation](https://github.com/mbezjak/napalm)
+ * [[Screenshots]]
